@@ -1,0 +1,36 @@
+.header {
+  block-size: 60px;
+  background-color: #000;
+  padding-block: 18px;
+}
+
+.header__container {
+  display: flex;
+  justify-content: space-between;
+  padding-inline: 20px;
+}
+
+.container {
+  min-inline-size: 380px;
+  max-inline-size: 1440px;
+  margin: 0 auto;
+}
+
+.header__icon {
+  padding-block-start: 2px;
+}
+
+.header__links-list {
+  display: flex;
+  gap: 41.6px;
+}
+
+.header__link {
+  text-decoration: none;
+  color: #fff;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  text-transform: uppercase;
+  line-height: 24px;
+}
