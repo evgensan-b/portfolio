@@ -34,3 +34,145 @@
   text-transform: uppercase;
   line-height: 24px;
 }
+
+.section {
+  padding-block: 60px;
+}
+
+.section__dark {
+  background-color: #000;
+}
+
+.hero {
+  display: flex;
+}
+
+.hero__aside {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: space-between;
+  padding-inline: 22px;
+  position: relative;
+}
+
+.aside__description {
+  writing-mode: sideways-lr;
+  color: #fff;
+  font-family: 'Mulish', sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.aside__description.year::after {
+  content: '';
+  position: absolute;
+  width: 1px;
+  height: clamp(27rem, 24.6698rem + 9.8113vw, 33.5rem);
+  background-color: #fff;
+  left: 29px;
+  bottom: 41px;
+}
+
+.hero__container {
+  display: flex;
+  gap: 40px;
+  padding-inline: 20px;
+}
+
+.hero__main-container {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding-block-start: 100px;
+  padding-inline-start: 20px;
+}
+
+.hero__statistic-container {
+  display: flex;
+  gap: 59px;
+}
+
+.hero__title-statistic {
+  color: #fff;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 300;
+  font-size: 48px;
+  line-height: 54px;
+  text-transform: uppercase;
+}
+
+.hero__title-statistic-description {
+  color: #fff;
+  font-family: 'Mulish', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  margin-block-start: 9px;
+  padding-inline-start: 28px;
+}
+
+.hero__title {
+  color: #fff;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 300;
+  font-size: clamp(3.5rem, 2.1557rem + 5.6604vw, 7.25rem);
+  line-height: clamp(4rem, 2.4764rem + 6.4151vw, 8.25rem);
+  text-transform: uppercase;
+}
+
+.hero__title-description {
+  color: #fff;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 28px;
+  text-transform: uppercase;
+  letter-spacing: 0.2px;
+}
+
+.hero__scroll {
+  color: #fff;
+  font-family: 'Mulish', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  margin-block-start: 115px;
+}
+
+.hero__scroll svg {
+  transform: translate(4px, 4px);
+}
+
+.hero__image-container {
+  align-self: center;
+  max-block-size: 220px;
+  max-inline-size: 220px;
+}
+
+.hero__image {
+  display: block;
+  block-size: 100%;
+  inline-size: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero_description {
+  max-inline-size: 280px;
+  min-inline-size: 220px;
+  display: flex;
+  gap: 297px;
+  flex-direction: column;
+  align-items: end;
+}
+
+.hero__discription-text {
+  max-inline-size: 220px;
+  text-align: right;
+  color: #fff;
+  font-family: 'Mulish', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+}
