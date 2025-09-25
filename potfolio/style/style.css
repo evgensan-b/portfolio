@@ -326,3 +326,111 @@
   block-size: 534px;
   align-self: start;
 }
+
+.price__title {
+  color: #222;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 40px;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  margin-block-end: 12px;
+}
+
+.price__text {
+  color: #222;
+  font-family: 'Mulish', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  margin-block-end: 40px;
+}
+
+.price__card-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+.price__card {
+  border: 1px solid #222;
+  padding: 24px;
+  inline-size: 320px;
+  block-size: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.price__card-title {
+  color: #222;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 28px;
+  text-transform: uppercase;
+  margin-block-end: 12px;
+}
+
+.price__service-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.price__service {
+  position: relative;
+  color: #222;
+  font-family: 'Mulish', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  padding-inline-start: 12px;
+}
+
+.price__service::before {
+  content: '';
+  position: absolute;
+  background-color: #222;
+  inline-size: 6px;
+  block-size: 6px;
+  inset-inline-start: 0;
+  inset-block-start: 8px;
+}
+
+.price__service-value {
+  color: #222;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  text-transform: uppercase;
+  margin-block-start: 12px;
+}
+
+.price__service-description {
+  color: #222;
+  font-family: 'Mulish', sans-serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  margin-block-end: 12px;
+}
+
+.price__button {
+  background-color: #222;
+  color: #fff;
+  border: none;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  text-transform: uppercase;
+  padding-block-end: 18px;
+  padding-block-start: 18px;
+  inline-size: 100%;
+  cursor: pointer;
+}
