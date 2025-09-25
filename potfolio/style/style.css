@@ -1,6 +1,6 @@
 .header {
   block-size: 60px;
-  background-color: #000;
+  background-color: #222;
   padding-block: 18px;
 }
 
@@ -433,4 +433,72 @@
   padding-block-start: 18px;
   inline-size: 100%;
   cursor: pointer;
+}
+
+.faq__main-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.faq__title {
+  color: #fff;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 40px;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+  margin-block-end: 12px;
+}
+
+.faq__text {
+  color: #fff;
+  font-family: 'Mulish', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  margin-block-end: 40px;
+}
+
+.faq__list {
+  max-width: 680px;
+  display: flex;
+  flex-direction: column;
+}
+
+.faq__list-item {
+  border-bottom: 1px solid #fff;
+}
+
+.faq__button {
+  display: flex;
+  justify-content: space-between;
+  padding-inline: 0;
+  color: #fff;
+  background-color: inherit;
+  border: none;
+  width: 100%;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 28px;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+  cursor: pointer;
+  margin-block-start: 15.2px;
+  margin-block-end: 17.8px;
+}
+
+.faq__icon {
+  margin-block-start: 3px;
+}
+
+.faq__text-button {
+  padding-block-end: 20px;
+  color: #fff;
+  font-family: 'Mulish', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
 }
