@@ -35,6 +35,10 @@
   line-height: 24px;
 }
 
+.header__link:hover {
+  color: #FF3C3C;
+}
+
 .section {
   padding-block: 60px;
   padding-inline: 20px;
@@ -140,6 +144,11 @@
   font-size: 16px;
   line-height: 24px;
   margin-block-start: 113px;
+  text-decoration: none;
+}
+
+.hero__scroll:hover {
+  color: #FF3C3C;
 }
 
 .hero__scroll svg {
@@ -364,6 +373,14 @@
   justify-content: space-between;
 }
 
+.price__card:hover {
+  border: 1px solid #FF3C3C;
+}
+
+.price__card:hover .price__button{
+  background-color: #FF3C3C;
+}
+
 .price__card-title {
   color: #222;
   font-family: 'Oswald', sans-serif;
@@ -490,6 +507,14 @@
   margin-block-end: 17.5px;
 }
 
+.faq__button:hover {
+  color: #FF3C3C;
+}
+
+.faq__button:hover.faq__button-active {
+  color: #fff;
+}
+
 .faq__icon {
   margin-block-start: 3px;
 }
@@ -501,11 +526,6 @@
   font-weight: 400;
   font-size: 16px;
   line-height: 24px;
-}
-
-.footer {
-  /* padding-block-start: 40px;
-  padding-inline: 20px; */
 }
 
 .footer__top {
@@ -537,10 +557,16 @@
 }
 
 .footer__input {
+  border-radius: 0;
+  border: 1px solid #222;
   min-inline-size: 256px;
   max-inline-size: 380px;
   block-size: 60px;
   flex: 1;
+}
+
+.footer__input:hover {
+  border: 1px solid #FF3C3C;
 }
 
 .footer__input::placeholder {
@@ -566,10 +592,17 @@
   max-inline-size: 200px;
   cursor: pointer;
   flex: 1;
+}
+
+.footer__button:hover {
+  background-color: #FF3C3C;
 } 
 
-.footer__link-list {
+.footer__dark {
   background-color: #222;
+}
+
+.footer__link-list {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -589,4 +622,43 @@
   line-height: 24px;
   letter-spacing: 0.3px;
   text-transform: uppercase;
+  text-decoration: none;
+}
+
+.footer__link:hover {
+  color: #FF3C3C;
+}
+
+@media (width <= 780px) {
+  .footer__link:hover {
+    color: #fff;
+  }
+
+  .footer__button:hover {
+  background-color: #222;
+  }
+
+  .footer__input:hover {
+    border: 1px solid #222;
+  }
+
+  .faq__button:hover {
+    color: #fff;
+  }
+
+  .price__card:hover {
+    border: 1px solid #222;
+  }
+
+  .price__card:hover .price__button{
+    background-color: #222;
+  }
+
+  .hero__scroll:hover {
+    color: #fff;
+  }
+
+  .header__link:hover {
+    color: #fff;
+  }
 }
