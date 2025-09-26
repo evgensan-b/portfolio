@@ -38,42 +38,46 @@
           <a class="header__link" href="#contacts">contacts</a>
         </li>
       </ul>
-    </nav>    
+    </nav>
+    <button class="burger__menu">
+      <svg class="burger__menu-icon" width="20" height="20" viewBox="0 0 20 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="8" width="12" height="2" fill="white"/>
+        <rect y="8" width="20" height="2" fill="white"/>
+      </svg>
+    </button>
     </div>
   </header>
   <main>
     <section class="section section__dark">
-      <div class="hero container">
+      <div class="hero__container container">
         <aside class="hero__aside">
           <p class="aside__description year">2025</p>
           <p class="aside__description">Best Photographer by MAX</p>
         </aside> 
-        <div class="hero__container">
-          <div class="hero__main-container">
-            <div class="hero__statistic-container">
-              <div>
-                <h2 class="hero__title-statistic">+ 487</h2>
-                <p class="hero__title-statistic-description">Photo sessions</p>
-              </div>
-              <div>
-                <h2 class="hero__title-statistic">+ 356</h2>
-                <p class="hero__title-statistic-description">Satisfied clients</p>
-              </div>
-            </div>
-            <h1 class="hero__title">Professional photographer</h1>
-            <p class="hero__title-description">Capture the Moment. Tell Your Story.</p>
-            <a href="#about" class="hero__scroll">Scroll down
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none">
-                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 5v14M19 12l-7 7-7-7"/></svg>
-            </a>
-          </div>
-          <div class="hero__image-container">
-            <img class="hero__image" style="aspect-ratio: 1 / 1;" src="./assets/image/webp/img-10.webp" alt="Portrait photography by Vera - natural light portrait session">
-          </div>
-          <div class="hero_description">
-            <img class="hero__image" src="./assets/image/webp/img-11.webp" alt="Portrait photography by Vera - natural light portrait session">
-            <p class="hero__description-text">Hi! I’m Vera, a photographer. For me, photography is more than just an image.</p>
-          </div>
+        <div class="hero__main-container">
+          <ul class="hero__statistic-list">
+            <li>
+              <h2 class="hero__statistic-title">+ 487</h2>
+              <p class="hero__statistic-description">Photo sessions</p>
+            </li>
+            <li>
+              <h2 class="hero__statistic-title">+ 356</h2>
+              <p class="hero__statistic-description">Satisfied clients</p>
+            </li>
+          </ul>
+          <h1 class="hero__title">Professional photographer</h1>
+          <p class="hero__title-description">Capture the Moment. Tell Your Story.</p>
+          <a href="#about" class="hero__scroll">Scroll down
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none">
+              <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 5v14M19 12l-7 7-7-7"/></svg>
+          </a>
+        </div>
+        <div class="hero__image-container">
+          <img class="hero__image" style="aspect-ratio: 1 / 1;" src="./assets/image/webp/img-10.webp" alt="Portrait photography by Vera - natural light portrait session">
+        </div>
+        <div class="hero_description">
+          <img class="hero__image" src="./assets/image/webp/img-11.webp" alt="Portrait photography by Vera - natural light portrait session">
+          <p class="hero__description-text">Hi! I’m Vera, a photographer. For me, photography is more than just an image.</p>
         </div>
       </div>
     </section>
@@ -307,7 +311,7 @@
           <a href="#0" class="footer__link">telegram</a>
         </li>
         <li class="footer__link-list-item">
-          <a href="#0" href="#0" class="footer__link">whatsapp</a>
+          <a href="#0" class="footer__link">whatsapp</a>
         </li>
         <li class="footer__link-list-item">
           <a href="#0" class="footer__link">Europe</a>
