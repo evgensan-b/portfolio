@@ -13,6 +13,7 @@
 .container {
   min-inline-size: 380px;
   max-inline-size: 1440px;
+  padding-inline: 20px;
   margin: 0 auto;
 }
 
@@ -47,13 +48,12 @@
   border: none;
 }
 
-.burger__menu-icon {
-  transform: translateX(-5px);
-}
+/* .burger__menu-icon {
+  transform: translateX(-1px);
+} */
 
 .section {
   padding-block: 60px;
-  padding-inline: 20px;
   overflow: hidden;
 }
 
@@ -83,7 +83,7 @@
   content: '';
   position: absolute;
   width: 1px;
-  height: clamp(27rem, 24.6698rem + 9.8113vw, 33.5rem);
+  height: clamp(432px, 37.22vw, 536px);
   background-color: #fff;
   left: 10px;
   bottom: 41px;
@@ -130,8 +130,8 @@
   color: #fff;
   font-family: 'Oswald', sans-serif;
   font-weight: 300;
-  font-size: clamp(3.5rem, 2.1557rem + 5.6604vw, 7.25rem);
-  line-height: clamp(4rem, 2.4764rem + 6.4151vw, 8.25rem);
+  font-size: clamp(4.25rem, 0.8214rem + 7.1429vw, 7.25rem);
+  line-height: clamp(5rem, 1.2857rem + 7.7381vw, 8.25rem);
   text-transform: uppercase;
 }
 
@@ -182,9 +182,9 @@
 .hero_description {
   max-inline-size: 280px;
   min-inline-size: 220px;
-  margin-inline-start: 40px;
+  margin-inline-start: clamp(1.5rem, 0.3571rem + 2.381vw, 2.5rem);
   display: flex;
-  gap: 297px;
+  gap: clamp(17.0625rem, 15.3482rem + 3.5714vw, 18.5625rem);
   flex-direction: column;
   align-items: end;
 }
@@ -206,7 +206,14 @@
 .about__card-list {
   display: flex;
   gap: 40px;
-  /* flex-wrap: wrap; */
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.about__card-list-item {
+  flex: 1;
+  min-inline-size: 440px;
+  max-inline-size: 728px;
 }
 
 .about__image {
@@ -216,6 +223,7 @@
   object-fit: cover;
   object-position: center;
   aspect-ratio: 1 / 1;
+  flex: 1 1 30%;
 }
 
 .about__title {
@@ -640,12 +648,8 @@
   color: #FF3C3C;
 }
 
-@media (width < 780px) {
-  .hero__aside {
-    display: none;
-  }
-
-  .footer__link:hover {
+@media (hover:none) and (pointer: coarse) {
+    .footer__link:hover {
     color: #fff;
   }
 
@@ -678,12 +682,72 @@
   }
 }
 
-@media (width <= 780px) {
+@media (width <= 1320px) {
+  .hero__image-container {
+    display: none;
+  }
+}
+
+@media (width < 1110px) {
+  .faq__main-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .faq__left-container {
+    margin-inline-end: auto;
+  }
+
+  .faq__list {
+    max-inline-size: 728px;
+  }
+}
+
+@media (width >= 768px) and (width < 1440px) {
+  .about__card-list-item:last-child .about__image {
+    display: none;
+  }
+
+  .section__about {
+    padding-block-end: 60px;
+  }
+
+  .about__card-list-item:first-child .about__text {
+    margin-block-end: 0;
+  }
+
+  .about__card-list-item:last-child {
+    margin-inline-end: auto;
+  }
+
+  .about__text-last {
+    margin-block-start: 0;
+  }
+}
+
+@media (width <= 768px) {
   .header__links-list {
     display: none;
   }
 
   .burger__menu {
     display: block;
+  }
+
+  .price__card-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .faq__main-container {
+    align-items: start;
+  }
+}
+
+@media (width < 768px) {
+  .hero__aside {
+    display: none;
   }
 }

@@ -6,13 +6,9 @@
 }
 
 body, html {
-  inline-size: 100vw;
+  /* inline-size: 100vw; */
   margin: 0 auto;
   overflow-x: hidden;
-  /* font-family: 'IBM Plex mono', sans-serif;
-  font-size: 18px;
-  font-weight: 400;
-  line-height: 23.4px; */
 }
 
 h1,
