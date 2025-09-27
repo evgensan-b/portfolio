@@ -37,16 +37,47 @@
 }
 
 .burger__menu {
-  cursor: pointer;
   display: none;
   padding: 0;
   background: none;
-  border: none;
+  display: none;
+  position: relative;
+  inline-size: 20px;
+  block-size: 20px;
 }
 
-/* .burger__menu-icon {
-  transform: translateX(-1px);
-} */
+.burger__menu-icon:first-child {
+  position: absolute;
+  inset-block-start: 7px;
+  inset-inline-end: 0;
+  display: block;
+  inline-size: 12px;
+  block-size: 2px;
+  background-color: #fff;
+}
+
+.burger__menu-icon:last-child {
+  position: absolute;
+  inset-block-end: 3px;
+  inset-inline-end: 0;
+  display: block;
+  inline-size: 20px;
+  block-size: 2px;
+  background-color: #fff;
+}
+
+.burger__menu-icon {
+  transition: all 0.3s ease;
+}
+
+.burger__menu.active .burger__menu-icon:first-child {
+  transform: rotate(45deg) translate(4px, 1px);
+  inline-size: 20px;
+}
+
+.burger__menu.active .burger__menu-icon:last-child {
+  transform: rotate(-45deg) translate(4px, -1px);
+}
 
 .section {
   padding-block: 60px;
