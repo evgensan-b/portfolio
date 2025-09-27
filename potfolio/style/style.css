@@ -179,7 +179,7 @@
   object-position: center;
 }
 
-.hero_description {
+.hero__description {
   max-inline-size: 280px;
   min-inline-size: 220px;
   margin-inline-start: clamp(1.5rem, 0.3571rem + 2.381vw, 2.5rem);
@@ -580,6 +580,7 @@
   border: 1px solid #222;
   min-inline-size: 256px;
   max-inline-size: 380px;
+  min-block-size: 60px;
   block-size: 60px;
   flex: 1;
 }
@@ -682,28 +683,7 @@
   }
 }
 
-@media (width <= 1320px) {
-  .hero__image-container {
-    display: none;
-  }
-}
-
-@media (width < 1110px) {
-  .faq__main-container {
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .faq__left-container {
-    margin-inline-end: auto;
-  }
-
-  .faq__list {
-    max-inline-size: 728px;
-  }
-}
-
-@media (width >= 768px) and (width < 1440px) {
+@media (width < 1440px) {
   .about__card-list-item:last-child .about__image {
     display: none;
   }
@@ -722,6 +702,27 @@
 
   .about__text-last {
     margin-block-start: 0;
+  }
+}
+
+@media (width <= 1320px) {
+  .hero__image-container {
+    display: none;
+  }
+}
+
+@media (width < 1110px) {
+  .faq__main-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .faq__left-container {
+    margin-inline-end: auto;
+  }
+
+  .faq__list {
+    max-inline-size: 728px;
   }
 }
 
@@ -747,7 +748,60 @@
 }
 
 @media (width < 768px) {
+  .hero__container {
+    flex-direction: column;
+    align-items: end;
+  }
+
   .hero__aside {
     display: none;
+  }
+
+  .hero__main-container {
+    padding-block-start: 0;
+    padding-block-end: 20px;
+    padding-inline-start: 0;
+  }
+
+  .hero__statistic-list {
+    gap: 57.7px;
+  }
+
+  .hero__title {
+    font-size: clamp(3.5rem, 2.7655rem + 3.0928vw, 4.25rem);
+    line-height: clamp(4rem, 3.0206rem + 4.1237vw, 5rem);
+  }
+
+  .hero__scroll {
+    display: none;
+  }
+
+  .hero__description {
+    max-inline-size: 220px;
+    gap: 60px;
+  }
+
+  .about__card-list-item {
+    min-inline-size: 340px;
+  }
+
+  .footer__form {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer__input {
+    min-inline-size: 340px;
+  }
+
+  .footer__button {
+    min-inline-size: 340px;
+  }
+}
+
+@media (width <= 380px) {
+  .footer__link-list {
+    flex-direction: column;
+    align-items: center;
   }
 }
