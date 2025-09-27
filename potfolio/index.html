@@ -8,6 +8,7 @@
   <link rel="icon" href="./assets/image/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="./assets/image/apple-touch-icon.png"> 
   <link rel="stylesheet" href="./assets/fonts/fonts.css">
+  <link rel="stylesheet" href="./style/variables.css">
   <link rel="stylesheet" href="./style/global.css">
   <link rel="stylesheet" href="./style/style.css">
   <script src="./scripts/script.js"></script>
@@ -51,7 +52,7 @@
     <section class="section section__dark">
       <div class="hero__container container">
         <aside class="hero__aside">
-          <p class="aside__description year">2025</p>
+          <p class="aside__description description__decoration">2025</p>
           <p class="aside__description">Best Photographer by MAX</p>
         </aside> 
         <div class="hero__main-container">
@@ -66,14 +67,14 @@
             </li>
           </ul>
           <h1 class="hero__title">Professional photographer</h1>
-          <p class="hero__title-description">Capture the Moment. Tell Your Story.</p>
+          <h3 class="hero__title-description">Capture the Moment. Tell Your Story.</h3>
           <a href="#about" class="hero__scroll">Scroll down
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none">
               <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 5v14M19 12l-7 7-7-7"/></svg>
           </a>
         </div>
         <div class="hero__image-container">
-          <img class="hero__image" style="aspect-ratio: 1 / 1;" src="./assets/image/webp/img-10.webp" alt="Portrait photography by Vera - natural light portrait session">
+          <img class="hero__image" src="./assets/image/webp/img-10.webp" alt="Portrait photography by Vera - natural light portrait session">
         </div>
         <div class="hero__description">
           <img class="hero__image" src="./assets/image/webp/img-11.webp" alt="Portrait photography by Vera - natural light portrait session">
@@ -87,7 +88,7 @@
           <li class="about__card-list-item">
             <article>
               <img class="about__image" src="./assets/image/webp/img-photographer-1.webp" alt="Portrait photography by Vera - natural light portrait session">
-              <h2 class="about__title">about me</h2>
+              <h2 class="section__title section__tittle-accent about__title">about me</h2>
               <p class="about__text">Hi! I’m Vera, a photographer with 5 years of experience. For me, photography is more than just an image. It’s a way to feel the moment, capture the atmosphere, and freeze time. I work with people, stories, and emotions.</p>
             </article>
           </li>
@@ -100,7 +101,7 @@
           <li class="about__card-list-item">
             <article>
               <img class="about__image" src="./assets/image/webp/img-photographer-3.webp" alt="Portrait photography by Vera - natural light portrait session">
-              <p class="about__text about__text-last">Seeing with heart. Shooting with soul.</p>
+              <p class="about__text">Seeing with heart. Shooting with soul.</p>
             </article>
           </li>
         </ul>
@@ -108,7 +109,7 @@
     </section>
     <section class="section section__dark" id="portfolio">
       <div class="container">
-        <h2 class="portfolio__title">my portfolio</h2>
+        <h2 class="section__title">my portfolio</h2>
         <p class="portfolio__text">Every shoot is a story. Here you’ll find portraits, love stories, family sessions, and more.</p>
         <div class="portfolio__slider">
           <img class="portfolio__image" src="./assets/image/webp/img-14.webp" alt="Portrait photography by Vera - natural light portrait session">
@@ -128,7 +129,7 @@
     </section>
     <section class="section" id="price">
       <div class="container">
-        <h2 class="price__title">Packages & Pricing</h2>
+        <h2 class="section__title section__tittle-accent">Packages & Pricing</h2>
         <p class="price__text">Choose the package that suits your story. All options are customizable to your needs.</p>
         <ul class="price__card-list">
           <li>
@@ -146,7 +147,7 @@
               </div>
               <div>
                 <p class="price__service-description">For short sessions and quick results</p>
-              <button class="price__button">Book now</button>
+              <button class="portfolio__button price__button">Book now</button>
               </div>
             </article>
           </li>
@@ -167,7 +168,7 @@
               </div>
               <div>
                 <p class="price__service-description">Perfect for couples, portraits, or lifestyle</p>
-              <button class="price__button">Book now</button>
+              <button class="portfolio__button price__button">Book now</button>
               </div>
             </article>
           </li>
@@ -189,7 +190,7 @@
               </div>
               <div>
                 <p class="price__service-description">For when you want to capture everything</p>
-              <button class="price__button">Book now</button>
+              <button class="portfolio__button price__button">Book now</button>
               </div>
             </article>
           </li>
@@ -211,7 +212,7 @@
               </div>
               <div>
                 <p class="price__service-description">Full-day or partial wedding coverage</p>
-              <button class="price__button">Book now</button>
+              <button class="portfolio__button price__button">Book now</button>
               </div>
             </article>
           </li>
@@ -221,12 +222,12 @@
     <section class="section section__dark" id="faq">
       <div class="container faq__main-container">
         <div class="faq__left-container">
-          <h2 class="faq__title">Frequently Asked Questions</h2>
+          <h2 class="section__title">Frequently Asked Questions</h2>
           <p class="faq__text">Everything You Wanted to Ask (and a Bit More)</p>
         </div>
         <ul class="faq__list">
           <li class="faq__list-item">
-            <button class="faq__button faq__button-active">How do I book a shoot?
+            <button class="portfolio__button faq__button faq__button-active">How do I book a shoot?
               <svg class="faq__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M19 11.25C19.4142 11.25 19.75 11.5858 19.75 12C19.75 12.4142 19.4142 12.75 19 12.75H5C4.58579 12.75 4.25 12.4142 4.25 12C4.25 11.5858 4.58579 11.25 5 11.25H19Z" fill="currentColor"/>
               </svg>
@@ -234,7 +235,7 @@
             <p class="faq__text-button">Super simple – just message me through any convenient platform (Instagram, Telegram, WhatsApp, or the contact form on this site). We’ll discuss your preferred date, city, and session type. Once confirmed, I’ll reserve the date for you and send over preparation tips.</p>
           </li>
           <li class="faq__list-item">
-            <button class="faq__button">Can I choose the location myself?
+            <button class="portfolio__button faq__button">Can I choose the location myself?
               <svg class="faq__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M12 4.25C12.4142 4.25 12.75 4.58579 12.75 5V11.25H19C19.4142 11.25 19.75 11.5858 19.75 12C19.75 12.4142 19.4142 12.75 19 12.75H12.75V19C12.75 19.4142 12.4142 19.75 12 19.75C11.5858 19.75 11.25 19.4142 11.25 19V12.75H5C4.58579 12.75 4.25 12.4142 4.25 12C4.25 11.5858 4.58579 11.25 5 11.25H11.25V5C11.25 4.58579 11.5858 4.25 12 4.25Z" fill="currentColor"/>
               </svg>
@@ -242,7 +243,7 @@
             <!-- <p class="faq__text-button">Absolutely! If there’s a special place you love or have in mind — I’m happy to shoot there. If you’re unsure, I can suggest beautiful spots with great lighting and atmosphere, tailored to your vision and mood.</p> -->
           </li>
           <li class="faq__list-item">
-            <button class="faq__button">How long does the shoot take?
+            <button class="portfolio__button faq__button">How long does the shoot take?
               <svg class="faq__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M12 4.25C12.4142 4.25 12.75 4.58579 12.75 5V11.25H19C19.4142 11.25 19.75 11.5858 19.75 12C19.75 12.4142 19.4142 12.75 19 12.75H12.75V19C12.75 19.4142 12.4142 19.75 12 19.75C11.5858 19.75 11.25 19.4142 11.25 19V12.75H5C4.58579 12.75 4.25 12.4142 4.25 12C4.25 11.5858 4.58579 11.25 5 11.25H11.25V5C11.25 4.58579 11.5858 4.25 12 4.25Z" fill="currentColor"/>
               </svg>
@@ -250,7 +251,7 @@
             <!-- <p class="faq__text-button">That depends on the package you choose. On average, sessions last from 1 to 4 hours. We’ll plan the pace and type of shoot together — from relaxed city strolls and love stories to more dynamic or editorial sessions.</p> -->
           </li>
           <li class="faq__list-item">
-            <button class="faq__button">When will I receive the photos?
+            <button class="portfolio__button faq__button">When will I receive the photos?
               <svg class="faq__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M12 4.25C12.4142 4.25 12.75 4.58579 12.75 5V11.25H19C19.4142 11.25 19.75 11.5858 19.75 12C19.75 12.4142 19.4142 12.75 19 12.75H12.75V19C12.75 19.4142 12.4142 19.75 12 19.75C11.5858 19.75 11.25 19.4142 11.25 19V12.75H5C4.58579 12.75 4.25 12.4142 4.25 12C4.25 11.5858 4.58579 11.25 5 11.25H11.25V5C11.25 4.58579 11.5858 4.25 12 4.25Z" fill="currentColor"/>
               </svg>
@@ -258,7 +259,7 @@
             <!-- <p class="faq__text-button">You’ll receive your edited photos within 7–14 days. For event and wedding sessions — up to 30 days. I deliver them in a stylish online gallery, where you can download them in full quality or easily share with friends and family.</p> -->
           </li>
           <li class="faq__list-item">
-            <button class="faq__button">Will you help me pose?
+            <button class="portfolio__button faq__button">Will you help me pose?
               <svg class="faq__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M12 4.25C12.4142 4.25 12.75 4.58579 12.75 5V11.25H19C19.4142 11.25 19.75 11.5858 19.75 12C19.75 12.4142 19.4142 12.75 19 12.75H12.75V19C12.75 19.4142 12.4142 19.75 12 19.75C11.5858 19.75 11.25 19.4142 11.25 19V12.75H5C4.58579 12.75 4.25 12.4142 4.25 12C4.25 11.5858 4.58579 11.25 5 11.25H11.25V5C11.25 4.58579 11.5858 4.25 12 4.25Z" fill="currentColor"/>
               </svg>
@@ -266,7 +267,7 @@
             <!-- <p class="faq__text-button">Definitely! I’ll guide you gently throughout the session — where to look, how to move, how to relax. The goal is to make you feel comfortable and natural. My approach is relaxed, and I’ll never force awkward poses. The result? Real, expressive, and beautiful photos.</p> -->
           </li>
           <li class="faq__list-item">
-            <button class="faq__button">What should I wear?
+            <button class="portfolio__button faq__button">What should I wear?
               <svg class="faq__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M12 4.25C12.4142 4.25 12.75 4.58579 12.75 5V11.25H19C19.4142 11.25 19.75 11.5858 19.75 12C19.75 12.4142 19.4142 12.75 19 12.75H12.75V19C12.75 19.4142 12.4142 19.75 12 19.75C11.5858 19.75 11.25 19.4142 11.25 19V12.75H5C4.58579 12.75 4.25 12.4142 4.25 12C4.25 11.5858 4.58579 11.25 5 11.25H11.25V5C11.25 4.58579 11.5858 4.25 12 4.25Z" fill="currentColor"/>
               </svg>
@@ -274,7 +275,7 @@
             <!-- <p class="faq__text-button">After booking, I’ll send you a style guide with suggestions for colors, textures, and combinations. The most important thing is that you feel confident in your outfit. I’m also happy to help you coordinate looks or plan something cohesive for couples or groups.</p> -->
           </li>
           <li class="faq__list-item">
-            <button class="faq__button">Do you retouch the photos?
+            <button class="portfolio__button faq__button">Do you retouch the photos?
               <svg class="faq__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M12 4.25C12.4142 4.25 12.75 4.58579 12.75 5V11.25H19C19.4142 11.25 19.75 11.5858 19.75 12C19.75 12.4142 19.4142 12.75 19 12.75H12.75V19C12.75 19.4142 12.4142 19.75 12 19.75C11.5858 19.75 11.25 19.4142 11.25 19V12.75H5C4.58579 12.75 4.25 12.4142 4.25 12C4.25 11.5858 4.58579 11.25 5 11.25H11.25V5C11.25 4.58579 11.5858 4.25 12 4.25Z" fill="currentColor"/>
               </svg>
@@ -282,7 +283,7 @@
             <!-- <p class="faq__text-button">Yes, all photos are color-corrected and lightly retouched. My editing style is clean and natural — no overdone filters or fake skin. Just you, at your best. Extra retouching is available upon request.</p> -->
           </li>
           <li class="faq__list-item">
-            <button class="faq__button">Can I get the raw files?
+            <button class="portfolio__button faq__button">Can I get the raw files?
               <svg class="faq__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M12 4.25C12.4142 4.25 12.75 4.58579 12.75 5V11.25H19C19.4142 11.25 19.75 11.5858 19.75 12C19.75 12.4142 19.4142 12.75 19 12.75H12.75V19C12.75 19.4142 12.4142 19.75 12 19.75C11.5858 19.75 11.25 19.4142 11.25 19V12.75H5C4.58579 12.75 4.25 12.4142 4.25 12C4.25 11.5858 4.58579 11.25 5 11.25H11.25V5C11.25 4.58579 11.5858 4.25 12 4.25Z" fill="currentColor"/>
               </svg>
@@ -299,7 +300,7 @@
       <form class="footer__form">
         <input class="footer__input" type="text" placeholder="YOUR NAME">
         <input class="footer__input" type="tel" placeholder="+1">
-        <button class="footer__button">Book now</button>
+        <button class="portfolio__button footer__button">Book now</button>
       </form>
     </div>
     <nav class="footer__dark">

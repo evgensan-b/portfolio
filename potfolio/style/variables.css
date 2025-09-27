@@ -1,0 +1,12 @@
+:root {
+  --basic-text: 'Mulish';
+  --basic-text-size: 16px;
+  --basic-text-line-height: 24px;
+  --accent-text: 'Oswald';
+  --accent-text-size: 20px;
+  --accent-text-line-height: 28px;
+  --accent-text-transform: uppercase;
+  --general-text-weight: 400;
+  --accent-color: #222;
+  --accent-hover-color: #FF3C3C;
+}

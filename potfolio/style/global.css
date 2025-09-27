@@ -6,7 +6,6 @@
 }
 
 body, html {
-  /* inline-size: 100vw; */
   margin: 0 auto;
   overflow-x: hidden;
 }
@@ -16,14 +15,28 @@ h2,
 h3,
 h4,
 h5,
-h6,
-p {
+h6 {
   margin: 0;
   padding: 0;
-  /* font-family: 'IBM Plex mono', sans-serif;
-  font-size: 18px;
-  font-weight: 400;
-  line-height: 23.4px; */
+  font-family: var(--accent-text), sans-serif;
+  font-weight: var(--general-text-weight);
+  font-size: var(--accent-text-size);
+  line-height: var(--accent-text-line-height);
+  text-transform: var(--accent-text-transform);
+}
+
+a {
+  text-decoration: none;
+}
+
+p,
+li {
+  margin: 0;
+  padding: 0;
+  font-family: var(--basic-text), sans-serif;
+  font-weight: var(--general-text-weight);
+  font-size: var(--basic-text-size);
+  line-height: var(--basic-text-line-height);
 }
 
 ul, li {
@@ -41,10 +54,12 @@ picture {
   padding: 0;
 }
 
-button,
-a {
+a, 
+button {
   color: currentColor;
   font-family: inherit;
   font-size: inherit;
   line-height: inherit;
+  border: none;
+  cursor: pointer;
 }
