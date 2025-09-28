@@ -10,6 +10,13 @@ body, html {
   overflow-x: hidden;
 }
 
+body.no-scroll {
+  overflow: hidden;
+  position: fixed;
+  inline-size: 100%;
+  block-size: 100%;
+}
+
 h1,
 h2,
 h3,

@@ -79,18 +79,8 @@
   transform: rotate(-45deg) translate(4px, -1px);
 }
 
-.header__nav.active {
-  display: flex;
-  position: fixed;
-  z-index: 1;
-  background-color: var(--accent-color);
-  inline-size: 100%;
-  top: 60px;
-  right: -100%;
-  align-items: center;
-  justify-content: center;
-  block-size: calc(100vh - 60px);
-  transition: right 0.3s ease;
+.header__nav {
+  display: block;
 }
 
 .section {
@@ -661,7 +651,17 @@
 
 @media (width <= 768px) {
   .header__nav {
-    display: none;
+    display: flex;
+    position: fixed;
+    z-index: 1;
+    background-color: var(--accent-color);
+    inline-size: 100%;
+    top: 60px;
+    right: -100%;
+    align-items: center;
+    justify-content: center;
+    block-size: calc(100vh - 60px);
+    transition: right 0.4s ease;
   }
 
   .header__nav.active {
