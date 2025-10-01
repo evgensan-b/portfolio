@@ -488,6 +488,48 @@
   color: #fff;
 }
 
+.dialog__window[open] {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-block-size: 356px;
+  inline-size: clamp(21.25rem, 11.4562rem + 41.2371vw, 31.25rem);
+  border: none;
+}
+
+.dialog__window[open] .button__modal {
+  position: absolute;
+  background: none;
+  top: 18px;
+  right: 12px;
+}
+
+.dialog__window[open] .footer__top-title {
+  text-align: center;
+}
+
+.dialog__window[open] .footer__form {
+  display: flex;
+  flex-direction: column;
+  inline-size: clamp(18.75rem, 13.8531rem + 20.6186vw, 23.75rem);
+  padding-block: 12px;
+}
+
+.dialog__window[open] .footer__button {
+  max-inline-size: 100%;
+  min-inline-size: 100%;
+}
+
+.dialog__window[open] .footer__input {
+  min-inline-size: 100%;
+}
+
+.dialog__window[open]::backdrop {
+  background-color: rgba(0 0 0 / 0.75);
+  backdrop-filter: blur(2px);
+}
+
 .footer__top {
   display: flex;
   flex-direction: column;
@@ -506,7 +548,7 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  width: 100%;
+  inline-size: 100%;
   padding-block: 20px;
   gap: 8px;
 }
@@ -727,6 +769,10 @@
 
   .about__card-list-item {
     min-inline-size: 340px;
+  }
+
+  .dialog__window[open] {
+    min-block-size: 384px;
   }
 
   .footer__form {

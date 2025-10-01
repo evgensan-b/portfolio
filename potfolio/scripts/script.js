@@ -2,7 +2,11 @@ document.addEventListener('DOMContentLoaded', function() {
   const burgerMenu = document.querySelector('.burger__menu');
   const mainMenu = document.querySelector('.header__nav');
   const navLinks = document.querySelectorAll('.header__link');
+  const modal = document.getElementById('dialog-id');
+  const openButton = document.querySelectorAll('[data-modal-open="dialog-id"]');
+  const closeButton = document.querySelector('.button__modal');
   const body = document.querySelector('body');
+  let scrollPosition = 0;
 
   burgerMenu.addEventListener('click', function() {
     burgerMenu.classList.toggle('active');
@@ -22,4 +26,50 @@ document.addEventListener('DOMContentLoaded', function() {
       body.classList.remove('no-scroll');
     });
   });
+
+  function openModal() {
+    scrollPosition = window.pageYOffset;
+    document.documentElement.dataset.scrollY = scrollPosition;
+    document.documentElement.classList.add('no-scroll');
+    document.documentElement.style.top = `-${scrollPosition}px`;
+    modal.showModal();
+  }
+
+  function closeModal() {
+    const scrollY = parseInt(document.documentElement.dataset.scrollY || '0');
+    document.documentElement.classList.remove('no-scroll');
+    document.documentElement.style.top = '';
+    window.scrollTo({
+    top: parseInt(document.documentElement.dataset.scrollY || '0'),
+    behavior: 'instant'
+    });
+    modal.close();
+    delete document.documentElement.dataset.scrollY;
+  }
+
+  openButton.forEach(button => {
+    button.addEventListener('click', openModal);
+  });
+
+  if (closeButton) {
+    closeButton.addEventListener('click', closeModal);
+  }
+
+  if (modal) {
+    modal.addEventListener('click',
+      function(e) {
+        if (e.target === modal) {
+          closeModal();
+        }
+      });
+  }
+
+  document.addEventListener('keydown',
+    function(e) {
+      if (e.key === 'Escape' && modal && modal.open) {
+        closeModal();
+      }
+    });
+
+
 });
