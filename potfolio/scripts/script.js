@@ -71,5 +71,63 @@ document.addEventListener('DOMContentLoaded', function() {
       }
     });
 
+  function saveAccordionState(openItemId) {
+    localStorage.setItem('faqOpenAccordion', openItemId);
+  }
 
+  function loadAccordionState() {
+    return localStorage.getItem('faqOpenAccordion');
+  }
+
+  function closeAllAccordions() {
+    const allItems = document.querySelectorAll('.faq__accordion-item');
+    allItems.forEach(item => {
+        item.removeAttribute('open');
+    });
+  }
+
+  function openAccordion(item) {
+    closeAllAccordions();
+    item.setAttribute('open', '');
+    const itemId = Array.from(document.querySelectorAll('.faq__accordion-item')).indexOf(item);
+    saveAccordionState(itemId.toString());
+  }
+
+  function initAccordion() {
+    const accordionItems = document.querySelectorAll('.faq__accordion-item');
+    const savedOpenItem = loadAccordionState();
+    closeAllAccordions();
+    
+    if (savedOpenItem !== null && savedOpenItem !== '') {
+        const itemIndex = parseInt(savedOpenItem);
+        if (itemIndex >= 0 && itemIndex < accordionItems.length) {
+            accordionItems[itemIndex].setAttribute('open', '');
+        }
+    } else {
+        accordionItems[0].setAttribute('open', '');
+        saveAccordionState('0');
+    }
+    
+    accordionItems.forEach((item, index) => {
+        const summary = item.querySelector('.faq__accordion-button');
+        summary.addEventListener('click', (e) => {
+            e.preventDefault();
+            
+            if (item.hasAttribute('open')) {
+                closeAllAccordions();
+                saveAccordionState('');
+            } else {
+                openAccordion(item);
+            }
+        });
+    });
+  }
+
+  document.addEventListener('DOMContentLoaded', function() {
+    initAccordion();
+  });
+
+  if (document.readyState === 'interactive' || document.readyState === 'complete') {
+    initAccordion();
+  }
 });

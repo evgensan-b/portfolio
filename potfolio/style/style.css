@@ -440,7 +440,6 @@
 
 .faq__main-container {
   display: flex;
-  flex-wrap: wrap;
   justify-content: space-between;
 }
 
@@ -449,18 +448,18 @@
   margin-block-end: 40px;
 }
 
-.faq__list {
-  max-inline-size: 680px;
+.faq__accordion {
+  inline-size: 680px;
   display: flex;
   flex-direction: column;
 }
 
-.faq__list-item {
+.faq__accordion-item {
   border-bottom: 1px solid #fff;
   margin-block-start: -1px;
 }
 
-.faq__button {
+.faq__accordion-button {
   display: flex;
   justify-content: space-between;
   padding-inline: 0;
@@ -469,21 +468,39 @@
   font-size: var(--accent-text-size);
   line-height: var(--accent-text-line-height);
   letter-spacing: 0.3px;
+  position: relative;
+  cursor: pointer;
 }
 
-.faq__button:hover {
+.faq__accordion-button:hover {
   color: var(--accent-hover-color);
 }
 
-/* .faq__button:hover.faq__button-active {
-  color: #fff;
-} */
-
-.faq__icon {
-  margin-block-start: 3px;
+.faq__icon-close,
+.faq__icon-open {
+  position: absolute;
+  right: 0;
+  top: 33%;
+  transition: opacity 0.2s ease-in-out;
 }
 
-.faq__text-button {
+.faq__icon-open {
+  opacity: 1;
+}
+
+.faq__icon-close {
+  opacity: 0;
+}
+
+details[open] > summary .faq__icon-open {
+  opacity: 0;
+}
+
+details[open] > summary .faq__icon-close {
+  opacity: 1;
+}
+
+.faq__accordion-text {
   padding-block-end: 20px;
   color: #fff;
 }
@@ -686,8 +703,8 @@
     margin-inline-end: auto;
   }
 
-  .faq__list {
-    max-inline-size: 728px;
+  .faq__accordion {
+   inline-size: 100%;
   }
 }
 

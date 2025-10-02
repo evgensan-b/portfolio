@@ -44,8 +44,13 @@ a {
   text-decoration: none;
 }
 
-a[href^="#"] {
-  scroll-behavior: smooth;
+summary {
+  list-style: none;
+}
+
+summary::marker,
+-webkit-details-marker {
+  display: none;
 }
 
 .scroll-smooth {
