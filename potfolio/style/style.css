@@ -272,11 +272,47 @@
   margin-block-end: 40px;
 }
 
-.portfolio__slider {
+.portfolio__slider-container {
+  position: relative;
   display: flex;
   justify-content: center;
+}
+
+.portfolio__slider-container::before,
+.portfolio__slider-container::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  height: 100%;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.portfolio__slider-container::before {
+  left: 0;
+  width: 30%;
+  background-color: rgba(0 0 0 / 0.2);
+}
+
+.portfolio__slider-container::after {
+  right: 0;
+  width: 30%;
+  background-color: rgba(0 0 0 / 0.2);
+}
+
+.portfolio__slider {
+  display: flex;
   gap: 20px;
   block-size: 654px;
+  transition: transform 3s linear;
+}
+
+.portfolio__slider-container.left-hover .portfolio__slider {
+  transform: translateX(32%);
+}
+
+.portfolio__slider-container.right-hover .portfolio__slider {
+  transform: translateX(-32%);
 }
 
 .portfolio__image {
@@ -738,6 +774,14 @@ details[open] > summary .faq__icon-close {
     display: block;
   }
 
+  .portfolio__slider-container.left-hover .portfolio__slider {
+  transform: translateX(40.6%);
+  }
+
+  .portfolio__slider-container.right-hover .portfolio__slider {
+  transform: translateX(-40.6%);
+  }
+
   .price__card-list {
     display: flex;
     flex-wrap: wrap;
@@ -807,6 +851,14 @@ details[open] > summary .faq__icon-close {
 }
 
 @media (width <= 380px) {
+  .portfolio__slider-container.left-hover .portfolio__slider {
+    transform: translateX(45.6%);
+  }
+
+  .portfolio__slider-container.right-hover .portfolio__slider {
+    transform: translateX(-45.6%);
+  }
+  
   .footer__link-list {
     flex-direction: column;
     align-items: center;

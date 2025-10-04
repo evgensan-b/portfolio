@@ -130,4 +130,55 @@ document.addEventListener('DOMContentLoaded', function() {
   if (document.readyState === 'interactive' || document.readyState === 'complete') {
     initAccordion();
   }
+
+  const container = document.querySelector('.portfolio__slider-container');
+
+  let touchStartX = 0;
+  let touchEndX = 0;
+
+  container.addEventListener('mousemove', (e) => {
+    const rect = container.getBoundingClientRect();
+    const mouseX = e.clientX - rect.left;
+    const zoneWidth = rect.width * 0.3;
+    
+    container.classList.remove('left-hover', 'right-hover');
+    
+    if (mouseX < zoneWidth) {
+      container.classList.add('left-hover');
+    } else if (mouseX > rect.width - zoneWidth) {
+      container.classList.add('right-hover');
+    }
+  });
+
+  container.addEventListener('mouseleave', () => {
+    container.classList.remove('left-hover', 'right-hover');
+  });
+
+  container.addEventListener('touchstart', (e) => {
+    touchStartX = e.changedTouches[0].screenX;
+  }, { passive: true });
+
+  container.addEventListener('touchend', (e) => {
+    touchEndX = e.changedTouches[0].screenX;
+    handleSwipe();
+  }, { passive: true });
+
+  function handleSwipe() {
+    const swipeThreshold = 50;
+    const diff = touchStartX - touchEndX;
+    
+    container.classList.remove('left-hover', 'right-hover');
+    
+    if (Math.abs(diff) > swipeThreshold) {
+      if (diff > 0) {
+        container.classList.add('right-hover');
+      } else {
+        container.classList.add('left-hover');
+      }
+    }
+    
+    setTimeout(() => {
+      container.classList.remove('left-hover', 'right-hover');
+    }, 100000);
+  }
 });
