@@ -110,7 +110,7 @@
 }
 
 .aside__description.description__decoration::after {
-  content: '';
+  content: "";
   position: absolute;
   width: 1px;
   height: clamp(432px, 37.22vw, 536px);
@@ -280,7 +280,7 @@
 
 .portfolio__slider-container::before,
 .portfolio__slider-container::after {
-  content: '';
+  content: "";
   position: absolute;
   top: 0;
   height: 100%;
@@ -291,13 +291,11 @@
 .portfolio__slider-container::before {
   left: 0;
   width: 30%;
-  background-color: rgba(0 0 0 / 0.2);
 }
 
 .portfolio__slider-container::after {
   right: 0;
   width: 30%;
-  background-color: rgba(0 0 0 / 0.2);
 }
 
 .portfolio__slider {
@@ -416,7 +414,7 @@
   border: 1px solid var(--accent-hover-color);
 }
 
-.price__card:hover .price__button{
+.price__card:hover .price__button {
   background-color: var(--accent-hover-color);
 }
 
@@ -438,7 +436,7 @@
 }
 
 .price__service::before {
-  content: '';
+  content: "";
   position: absolute;
   background-color: var(--accent-color);
   inline-size: 6px;
@@ -637,7 +635,7 @@ details[open] > summary .faq__icon-close {
 
 .footer__button:hover {
   background-color: var(--accent-hover-color);
-} 
+}
 
 .footer__dark {
   background-color: var(--accent-color);
@@ -667,7 +665,7 @@ details[open] > summary .faq__icon-close {
   color: var(--accent-hover-color);
 }
 
-@media (hover:none) and (pointer: coarse) {
+@media (hover: none) and (pointer: coarse) {
   .footer__link:hover {
     color: #fff;
   }
@@ -688,7 +686,7 @@ details[open] > summary .faq__icon-close {
     border: 1px solid var(--accent-color);
   }
 
-  .price__card:hover .price__button{
+  .price__card:hover .price__button {
     background-color: var(--accent-color);
   }
 
@@ -740,7 +738,7 @@ details[open] > summary .faq__icon-close {
   }
 
   .faq__accordion {
-   inline-size: 100%;
+    inline-size: 100%;
   }
 }
 
@@ -775,11 +773,11 @@ details[open] > summary .faq__icon-close {
   }
 
   .portfolio__slider-container.left-hover .portfolio__slider {
-  transform: translateX(40.6%);
+    transform: translateX(40.6%);
   }
 
   .portfolio__slider-container.right-hover .portfolio__slider {
-  transform: translateX(-40.6%);
+    transform: translateX(-40.6%);
   }
 
   .price__card-list {
@@ -858,7 +856,7 @@ details[open] > summary .faq__icon-close {
   .portfolio__slider-container.right-hover .portfolio__slider {
     transform: translateX(-45.6%);
   }
-  
+
   .footer__link-list {
     flex-direction: column;
     align-items: center;
